@@ -29,10 +29,6 @@
       "nome": "Bar, churrasco e utilidades"
     },
     {
-      "id": "lua-de-mel",
-      "nome": "Lua de mel"
-    },
-    {
       "id": "divertidos",
       "nome": "Divertidos"
     }
@@ -42,13 +38,13 @@
       "id": "coz-01",
       "nome": "Armário de Cozinha Completo Madesa Nice",
       "categoria": "cozinha",
-      "tipo": "cota",
+      "tipo": "fisico",
       "preco": 1850,
-      "valorCota": 150,
-      "totalCotas": 12,
+      "valorCota": null,
+      "totalCotas": null,
       "buscaGoogle": "Armário de Cozinha Completo Madesa Nice",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-01.jpg",
       "descricao": ""
     },
     {
@@ -61,7 +57,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de Panelas Cerâmica Antiaderente",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-02.jpg",
       "descricao": ""
     },
     {
@@ -74,7 +70,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de Panelas Tramontina Starflon Max",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-03.jpg",
       "descricao": ""
     },
     {
@@ -87,7 +83,7 @@
       "totalCotas": null,
       "buscaGoogle": "Fruteira de Chão com 3 Cestos",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-04.jpg",
       "descricao": ""
     },
     {
@@ -100,7 +96,7 @@
       "totalCotas": null,
       "buscaGoogle": "Conjunto de Assadeiras e Formas Marinex",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-05.jpg",
       "descricao": ""
     },
     {
@@ -113,7 +109,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit 12 Potes Herméticos",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-06.jpg",
       "descricao": ""
     },
     {
@@ -126,7 +122,7 @@
       "totalCotas": null,
       "buscaGoogle": "Escorredor de Louças Premium",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-07.jpg",
       "descricao": ""
     },
     {
@@ -139,7 +135,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de Assadeiras Tramontina Starflon Max",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-08.jpg",
       "descricao": ""
     },
     {
@@ -152,7 +148,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit 4 Utensílios Inox",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-09.jpg",
       "descricao": ""
     },
     {
@@ -165,7 +161,7 @@
       "totalCotas": null,
       "buscaGoogle": "Conjunto de Utensílios Inox",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-10.jpg",
       "descricao": ""
     },
     {
@@ -178,7 +174,7 @@
       "totalCotas": null,
       "buscaGoogle": "Conjunto 3 Formas para Bolo",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-11.jpg",
       "descricao": ""
     },
     {
@@ -191,7 +187,7 @@
       "totalCotas": null,
       "buscaGoogle": "Afiador de Facas Profissional",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-12.jpg",
       "descricao": ""
     },
     {
@@ -204,7 +200,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de Facas Inox com Cepo",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-13.jpg",
       "descricao": ""
     },
     {
@@ -217,7 +213,7 @@
       "totalCotas": null,
       "buscaGoogle": "Panela de Pressão (4,5L ou 6L)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-14.jpg",
       "descricao": ""
     },
     {
@@ -230,7 +226,7 @@
       "totalCotas": null,
       "buscaGoogle": "Frigideira Funda / Panela Wok Antiaderente",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-15.jpg",
       "descricao": ""
     },
     {
@@ -243,7 +239,7 @@
       "totalCotas": null,
       "buscaGoogle": "Tábua de Corte de Bambu ou Madeira",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-16.jpg",
       "descricao": ""
     },
     {
@@ -256,7 +252,7 @@
       "totalCotas": null,
       "buscaGoogle": "Porta-Temperos Giratório com Potes de Vidro",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-17.jpg",
       "descricao": ""
     },
     {
@@ -269,7 +265,7 @@
       "totalCotas": null,
       "buscaGoogle": "Garrafa Térmica para Café (1L)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-18.jpg",
       "descricao": ""
     },
     {
@@ -282,7 +278,7 @@
       "totalCotas": null,
       "buscaGoogle": "Chaleira ou Leiteira Inox",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-19.jpg",
       "descricao": ""
     },
     {
@@ -295,7 +291,7 @@
       "totalCotas": null,
       "buscaGoogle": "Lixeira de Inox com Pedal",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-20.jpg",
       "descricao": ""
     },
     {
@@ -308,7 +304,7 @@
       "totalCotas": null,
       "buscaGoogle": "Conjunto de Bowls / Tigelas de Inox ou Vidro",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-21.jpg",
       "descricao": ""
     },
     {
@@ -321,7 +317,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Peneiras e Escorredor de Macarrão/Arroz",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-22.jpg",
       "descricao": ""
     },
     {
@@ -334,7 +330,7 @@
       "totalCotas": null,
       "buscaGoogle": "Ralador Multifuncional Inox",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-23.jpg",
       "descricao": ""
     },
     {
@@ -347,7 +343,7 @@
       "totalCotas": null,
       "buscaGoogle": "Balança Digital de Cozinha",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-24.jpg",
       "descricao": ""
     },
     {
@@ -360,7 +356,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Medidores (Xícaras, Colheres e Jarra Medidora)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-25.jpg",
       "descricao": ""
     },
     {
@@ -373,7 +369,7 @@
       "totalCotas": null,
       "buscaGoogle": "Galheteiro (Azeite, Vinagre, Sal e Pimenta)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-26.jpg",
       "descricao": ""
     },
     {
@@ -386,7 +382,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Panos de Prato (10 unidades) e Panos Bate-Mão",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-27.jpg",
       "descricao": ""
     },
     {
@@ -399,7 +395,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Luva Térmica, Avental e Descansos de Panela",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-28.jpg",
       "descricao": ""
     },
     {
@@ -412,7 +408,7 @@
       "totalCotas": null,
       "buscaGoogle": "Tesoura de Cozinha, Abridor de Latas e Descascador",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-29.jpg",
       "descricao": ""
     },
     {
@@ -425,7 +421,7 @@
       "totalCotas": null,
       "buscaGoogle": "Cortador de Pizza e Rolo de Abrir Massa",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-30.jpg",
       "descricao": ""
     },
     {
@@ -438,7 +434,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de Tapetes Antiderrapantes para Cozinha",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/coz-31.jpg",
       "descricao": ""
     },
     {
@@ -451,7 +447,7 @@
       "totalCotas": null,
       "buscaGoogle": "Aparelho de Jantar Oxford Ryo Pink Sand",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-01.jpg",
       "descricao": ""
     },
     {
@@ -464,7 +460,7 @@
       "totalCotas": null,
       "buscaGoogle": "Aparelho de Jantar Tramontina Canyon",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-02.jpg",
       "descricao": ""
     },
     {
@@ -477,7 +473,7 @@
       "totalCotas": null,
       "buscaGoogle": "Faqueiro Tramontina Búzios",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-03.jpg",
       "descricao": ""
     },
     {
@@ -490,7 +486,7 @@
       "totalCotas": null,
       "buscaGoogle": "Saladeira Oxford Ryo Maresia",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-04.jpg",
       "descricao": ""
     },
     {
@@ -503,7 +499,7 @@
       "totalCotas": null,
       "buscaGoogle": "Conjunto 6 Copos Diamonds",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-05.jpg",
       "descricao": ""
     },
     {
@@ -516,7 +512,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de 12 Copos de Vidro",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-06.jpg",
       "descricao": ""
     },
     {
@@ -529,7 +525,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo Americano de Juta",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-07.jpg",
       "descricao": ""
     },
     {
@@ -542,7 +538,7 @@
       "totalCotas": null,
       "buscaGoogle": "Açucareiro de Cerâmica Hauskraft Oásis",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-08.jpg",
       "descricao": ""
     },
     {
@@ -555,7 +551,7 @@
       "totalCotas": null,
       "buscaGoogle": "Taças de Sobremesa Camilia",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-09.jpg",
       "descricao": ""
     },
     {
@@ -568,7 +564,7 @@
       "totalCotas": null,
       "buscaGoogle": "Conjunto 2 Jarras de Vidro com Tampa",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-10.jpg",
       "descricao": ""
     },
     {
@@ -581,7 +577,7 @@
       "totalCotas": null,
       "buscaGoogle": "Cumbucas de Fibra de Trigo",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-11.jpg",
       "descricao": ""
     },
     {
@@ -594,7 +590,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de 6 Taças de Vinho de Cristal",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-12.jpg",
       "descricao": ""
     },
     {
@@ -607,7 +603,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de 6 Taças de Espumante",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-13.jpg",
       "descricao": ""
     },
     {
@@ -620,7 +616,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de 6 Taças de Água / Suco",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-14.jpg",
       "descricao": ""
     },
     {
@@ -633,7 +629,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de 6 Xícaras de Café com Pires",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-15.jpg",
       "descricao": ""
     },
     {
@@ -646,7 +642,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de 6 Xícaras de Chá com Pires",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-16.jpg",
       "descricao": ""
     },
     {
@@ -659,7 +655,7 @@
       "totalCotas": null,
       "buscaGoogle": "Conjunto de Canecas de Cerâmica ou Porcelana",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-17.jpg",
       "descricao": ""
     },
     {
@@ -672,7 +668,7 @@
       "totalCotas": null,
       "buscaGoogle": "Boleira com Tampa de Vidro",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-18.jpg",
       "descricao": ""
     },
     {
@@ -685,7 +681,7 @@
       "totalCotas": null,
       "buscaGoogle": "Queijeira e Manteigueira",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-19.jpg",
       "descricao": ""
     },
     {
@@ -698,7 +694,7 @@
       "totalCotas": null,
       "buscaGoogle": "Travessas de Porcelana ou Cerâmica",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-20.jpg",
       "descricao": ""
     },
     {
@@ -711,7 +707,7 @@
       "totalCotas": null,
       "buscaGoogle": "Petisqueira com Divisórias",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-21.jpg",
       "descricao": ""
     },
     {
@@ -724,7 +720,7 @@
       "totalCotas": null,
       "buscaGoogle": "Conjunto de 6 Sousplats",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-22.jpg",
       "descricao": ""
     },
     {
@@ -737,7 +733,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Guardanapos de Tecido com Porta-Guardanapos",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-23.jpg",
       "descricao": ""
     },
     {
@@ -750,7 +746,7 @@
       "totalCotas": null,
       "buscaGoogle": "Toalha de Mesa para o Dia a Dia e Toalha Especial",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-24.jpg",
       "descricao": ""
     },
     {
@@ -763,7 +759,7 @@
       "totalCotas": null,
       "buscaGoogle": "Caminho de Mesa / Trilho",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-25.jpg",
       "descricao": ""
     },
     {
@@ -776,7 +772,7 @@
       "totalCotas": null,
       "buscaGoogle": "Bandeja para Servir / Café da Manhã",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-26.jpg",
       "descricao": ""
     },
     {
@@ -789,7 +785,7 @@
       "totalCotas": null,
       "buscaGoogle": "Conjunto de Porta-Copos",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-27.jpg",
       "descricao": ""
     },
     {
@@ -802,46 +798,47 @@
       "totalCotas": null,
       "buscaGoogle": "Aparelho de Fondue",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/mes-28.jpg",
       "descricao": ""
     },
     {
       "id": "ele-01",
-      "nome": "Lava e Seca Midea Titanium Inverter",
+      "nome": "Lava e Seca Samsung 15 kg WD15H7300 Branco",
       "categoria": "eletros",
-      "tipo": "cota",
+      "tipo": "fisico",
       "preco": 3499,
-      "valorCota": 100,
-      "totalCotas": 35,
-      "buscaGoogle": "Lava e Seca Midea Titanium Inverter",
-      "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
+      "valorCota": null,
+      "totalCotas": null,
+      "buscaGoogle": "Lava e Seca Samsung 15 kg WD15H7300 Branco",
+      "linkProduto": "https://a.co/d/010MMpjK",
+      "imagem": "./assets/produtos/ele-01.jpg",
+      "descricao": "",
+      "reservadoFixo": true
     },
     {
       "id": "ele-02",
       "nome": "Geladeira Consul Duplex Frost Free",
       "categoria": "eletros",
-      "tipo": "cota",
+      "tipo": "fisico",
       "preco": 3299,
-      "valorCota": 150,
-      "totalCotas": 22,
+      "valorCota": null,
+      "totalCotas": null,
       "buscaGoogle": "Geladeira Consul Duplex Frost Free",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-02.jpg",
       "descricao": ""
     },
     {
       "id": "ele-03",
-      "nome": "Smart TV LG 50\"",
+      "nome": "Smart TV Samsung LED 50\" Crystal UHD 4K",
       "categoria": "eletros",
-      "tipo": "cota",
+      "tipo": "fisico",
       "preco": 2399,
-      "valorCota": 200,
-      "totalCotas": 12,
-      "buscaGoogle": "Smart TV LG 50\"",
-      "linkProduto": "",
-      "imagem": "",
+      "valorCota": null,
+      "totalCotas": null,
+      "buscaGoogle": "Smart TV Samsung 50 LH50BEFH4GGXZD Crystal UHD 4K",
+      "linkProduto": "https://meli.la/2J7UXqp",
+      "imagem": "./assets/produtos/ele-03.webp",
       "descricao": ""
     },
     {
@@ -854,7 +851,7 @@
       "totalCotas": null,
       "buscaGoogle": "Soundbar JBL SB180",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-04.jpg",
       "descricao": ""
     },
     {
@@ -867,7 +864,7 @@
       "totalCotas": null,
       "buscaGoogle": "Aspirador Robô Philco PAS23",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-05.jpg",
       "descricao": ""
     },
     {
@@ -880,7 +877,7 @@
       "totalCotas": null,
       "buscaGoogle": "Batedeira Planetária",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-06.jpg",
       "descricao": ""
     },
     {
@@ -893,7 +890,7 @@
       "totalCotas": null,
       "buscaGoogle": "Ventilador de Coluna Mallory Chronos",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-07.jpg",
       "descricao": ""
     },
     {
@@ -906,21 +903,22 @@
       "totalCotas": null,
       "buscaGoogle": "Espremedor de Frutas Mondial Turbo",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-08.jpg",
       "descricao": ""
     },
     {
       "id": "ele-09",
       "nome": "Fogão 4 ou 5 Bocas (ou Cooktop + Forno Elétrico)",
       "categoria": "eletros",
-      "tipo": "cota",
+      "tipo": "fisico",
       "preco": 999,
-      "valorCota": 100,
-      "totalCotas": 10,
+      "valorCota": null,
+      "totalCotas": null,
       "buscaGoogle": "Fogão 4 ou 5 Bocas (ou Cooktop + Forno Elétrico)",
       "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
+      "imagem": "./assets/produtos/ele-09.jpg",
+      "descricao": "",
+      "reservadoFixo": true
     },
     {
       "id": "ele-10",
@@ -932,8 +930,9 @@
       "totalCotas": null,
       "buscaGoogle": "Micro-ondas Inox ou Espelhado",
       "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
+      "imagem": "./assets/produtos/ele-10.jpg",
+      "descricao": "",
+      "reservadoFixo": true
     },
     {
       "id": "ele-11",
@@ -945,7 +944,7 @@
       "totalCotas": null,
       "buscaGoogle": "Air Fryer (Fritadeira Elétrica sem Óleo ou Oven)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-11.jpg",
       "descricao": ""
     },
     {
@@ -958,7 +957,7 @@
       "totalCotas": null,
       "buscaGoogle": "Liquidificador de Alta Potência",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-12.jpg",
       "descricao": ""
     },
     {
@@ -971,7 +970,7 @@
       "totalCotas": null,
       "buscaGoogle": "Cafeteira Elétrica ou de Cápsulas",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-13.jpg",
       "descricao": ""
     },
     {
@@ -984,7 +983,7 @@
       "totalCotas": null,
       "buscaGoogle": "Sanduicheira e Grill Elétrico",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-14.jpg",
       "descricao": ""
     },
     {
@@ -997,7 +996,7 @@
       "totalCotas": null,
       "buscaGoogle": "Torradeira Elétrica",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-15.jpg",
       "descricao": ""
     },
     {
@@ -1010,7 +1009,7 @@
       "totalCotas": null,
       "buscaGoogle": "Chaleira Elétrica",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-16.jpg",
       "descricao": ""
     },
     {
@@ -1023,7 +1022,7 @@
       "totalCotas": null,
       "buscaGoogle": "Mixer 3 em 1 ou Multiprocessador de Alimentos",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-17.jpg",
       "descricao": ""
     },
     {
@@ -1036,7 +1035,7 @@
       "totalCotas": null,
       "buscaGoogle": "Panela Elétrica de Arroz ou de Pressão",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-18.jpg",
       "descricao": ""
     },
     {
@@ -1049,7 +1048,7 @@
       "totalCotas": null,
       "buscaGoogle": "Purificador de Água Refrigerado",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-19.jpg",
       "descricao": ""
     },
     {
@@ -1062,20 +1061,20 @@
       "totalCotas": null,
       "buscaGoogle": "Aspirador de Pó Vertical 2 em 1",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-20.jpg",
       "descricao": ""
     },
     {
       "id": "ele-21",
       "nome": "Ar-Condicionado Split Inverter ou Climatizador",
       "categoria": "eletros",
-      "tipo": "cota",
+      "tipo": "fisico",
       "preco": 2299,
-      "valorCota": 150,
-      "totalCotas": 15,
+      "valorCota": null,
+      "totalCotas": null,
       "buscaGoogle": "Ar-Condicionado Split Inverter ou Climatizador",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-21.jpg",
       "descricao": ""
     },
     {
@@ -1088,34 +1087,35 @@
       "totalCotas": null,
       "buscaGoogle": "Coifa ou Depurador de Ar",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ele-22.jpg",
       "descricao": ""
     },
     {
       "id": "qua-01",
-      "nome": "Guarda-Roupa Casal Vegas",
+      "nome": "Guarda-Roupa Casal Modulado com Espelho 3 Portas de Correr e 6 Gavetas Móveis Lopas Spazio Glass",
       "categoria": "quarto",
-      "tipo": "cota",
+      "tipo": "fisico",
       "preco": 2199,
-      "valorCota": 200,
-      "totalCotas": 11,
-      "buscaGoogle": "Guarda-Roupa Casal Vegas",
-      "linkProduto": "",
-      "imagem": "",
+      "valorCota": null,
+      "totalCotas": null,
+      "buscaGoogle": "Guarda-Roupa Casal Modulado Lopas Spazio Glass 3 Portas",
+      "linkProduto": "https://www.magazineluiza.com.br/guarda-roupa-casal-modulado-com-espelho-3-portas-de-correr-6-gavetas-moveis-lopas-spazio-glass/p/230632700/mo/guro/?partner_id=64853&utm_source=pdp_desk&utm_medium=share&seller_id=magazineluiza",
+      "imagem": "./assets/produtos/qua-01.jpg",
       "descricao": ""
     },
     {
       "id": "qua-02",
       "nome": "Cama Box Baú Casal + Colchão Ortobom",
       "categoria": "quarto",
-      "tipo": "cota",
+      "tipo": "fisico",
       "preco": 1699,
-      "valorCota": 100,
-      "totalCotas": 17,
+      "valorCota": null,
+      "totalCotas": null,
       "buscaGoogle": "Cama Box Baú Casal + Colchão Ortobom",
       "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
+      "imagem": "./assets/produtos/qua-02.jpg",
+      "descricao": "",
+      "reservadoFixo": true
     },
     {
       "id": "qua-03",
@@ -1127,7 +1127,7 @@
       "totalCotas": null,
       "buscaGoogle": "Penteadeira com Espelho",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-03.jpg",
       "descricao": ""
     },
     {
@@ -1140,7 +1140,7 @@
       "totalCotas": null,
       "buscaGoogle": "Edredom 100% Algodão",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-04.jpg",
       "descricao": ""
     },
     {
@@ -1153,7 +1153,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit 4 Travesseiros Viscoelásticos Premium",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-05.jpg",
       "descricao": ""
     },
     {
@@ -1166,7 +1166,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de Lençol Casal 100% Algodão",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-06.jpg",
       "descricao": ""
     },
     {
@@ -1179,7 +1179,7 @@
       "totalCotas": null,
       "buscaGoogle": "Manta Queen Fleece Mink",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-07.jpg",
       "descricao": ""
     },
     {
@@ -1192,7 +1192,7 @@
       "totalCotas": null,
       "buscaGoogle": "Manta Fleece de Microfibra",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-08.jpg",
       "descricao": ""
     },
     {
@@ -1205,7 +1205,7 @@
       "totalCotas": null,
       "buscaGoogle": "Protetor de Colchão Impermeável Casal",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-09.jpg",
       "descricao": ""
     },
     {
@@ -1218,7 +1218,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Protetores de Travesseiro Impermeáveis",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-10.jpg",
       "descricao": ""
     },
     {
@@ -1231,7 +1231,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogos de Lençol Extras (2 a 3 jogos 100% Algodão)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-11.jpg",
       "descricao": ""
     },
     {
@@ -1244,7 +1244,7 @@
       "totalCotas": null,
       "buscaGoogle": "Cobre-Leito / Colcha Casal com Porta-Travesseiros",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-12.jpg",
       "descricao": ""
     },
     {
@@ -1257,7 +1257,7 @@
       "totalCotas": null,
       "buscaGoogle": "Fronhas Avulsas Extras",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-13.jpg",
       "descricao": ""
     },
     {
@@ -1270,7 +1270,7 @@
       "totalCotas": null,
       "buscaGoogle": "Saia para Cama Box",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-14.jpg",
       "descricao": ""
     },
     {
@@ -1283,7 +1283,7 @@
       "totalCotas": null,
       "buscaGoogle": "Par de Mesas de Cabeceira",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-15.jpg",
       "descricao": ""
     },
     {
@@ -1296,7 +1296,7 @@
       "totalCotas": null,
       "buscaGoogle": "Abajures ou Luminárias de Cabeceira",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-16.jpg",
       "descricao": ""
     },
     {
@@ -1309,7 +1309,7 @@
       "totalCotas": null,
       "buscaGoogle": "Cortina Blackout para Quarto",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-17.jpg",
       "descricao": ""
     },
     {
@@ -1322,7 +1322,7 @@
       "totalCotas": null,
       "buscaGoogle": "Espelho de Corpo Inteiro",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-18.jpg",
       "descricao": ""
     },
     {
@@ -1335,7 +1335,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Cabides de Veludo (50 unidades)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-19.jpg",
       "descricao": ""
     },
     {
@@ -1348,7 +1348,7 @@
       "totalCotas": null,
       "buscaGoogle": "Organizadores de Gaveta (Colmeias) e Sacos a Vácuo",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-20.jpg",
       "descricao": ""
     },
     {
@@ -1361,7 +1361,7 @@
       "totalCotas": null,
       "buscaGoogle": "Sapateira",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/qua-21.jpg",
       "descricao": ""
     },
     {
@@ -1374,33 +1374,33 @@
       "totalCotas": null,
       "buscaGoogle": "Rack com Painel Ripado",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-01.jpg",
       "descricao": ""
     },
     {
       "id": "sal-02",
-      "nome": "Sofá",
+      "nome": "Sofá-cama Retrátil Reclinável 3 Lugares Molas Ensacadas Linho 2,00m Arezzo - Cinza",
       "categoria": "sala",
-      "tipo": "cota",
+      "tipo": "fisico",
       "preco": 2199,
-      "valorCota": 200,
-      "totalCotas": 11,
-      "buscaGoogle": "Sofá",
-      "linkProduto": "",
-      "imagem": "",
+      "valorCota": null,
+      "totalCotas": null,
+      "buscaGoogle": "Sofá-cama Retrátil Reclinável 3 Lugares Molas Ensacadas Linho 2,00m Arezzo Cinza",
+      "linkProduto": "https://meli.la/24yrAXD",
+      "imagem": "./assets/produtos/sal-02.webp",
       "descricao": ""
     },
     {
       "id": "sal-03",
       "nome": "Mesa de Jantar com 4 Cadeiras",
       "categoria": "sala",
-      "tipo": "cota",
+      "tipo": "fisico",
       "preco": 1499,
-      "valorCota": 150,
-      "totalCotas": 10,
+      "valorCota": null,
+      "totalCotas": null,
       "buscaGoogle": "Mesa de Jantar com 4 Cadeiras",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-03.jpg",
       "descricao": ""
     },
     {
@@ -1413,7 +1413,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit 4 Almofadas Suede Drapeadas",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-04.jpg",
       "descricao": ""
     },
     {
@@ -1426,7 +1426,7 @@
       "totalCotas": null,
       "buscaGoogle": "Tapete de Sala Tenerife",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-05.jpg",
       "descricao": ""
     },
     {
@@ -1439,7 +1439,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit 2 Almofadas Baguete Suede",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-06.jpg",
       "descricao": ""
     },
     {
@@ -1452,7 +1452,7 @@
       "totalCotas": null,
       "buscaGoogle": "Mesa de Centro",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-07.jpg",
       "descricao": ""
     },
     {
@@ -1465,33 +1465,7 @@
       "totalCotas": null,
       "buscaGoogle": "Mesa Lateral / de Apoio",
       "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
-    },
-    {
-      "id": "sal-09",
-      "nome": "Poltrona Decorativa ou Puff",
-      "categoria": "sala",
-      "tipo": "fisico",
-      "preco": 449,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Poltrona Decorativa ou Puff",
-      "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
-    },
-    {
-      "id": "sal-10",
-      "nome": "Aparador ou Buffet",
-      "categoria": "sala",
-      "tipo": "fisico",
-      "preco": 799,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Aparador ou Buffet",
-      "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-08.jpg",
       "descricao": ""
     },
     {
@@ -1504,7 +1478,7 @@
       "totalCotas": null,
       "buscaGoogle": "Manta Decorativa para Sofá",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-11.jpg",
       "descricao": ""
     },
     {
@@ -1517,7 +1491,7 @@
       "totalCotas": null,
       "buscaGoogle": "Cortina para Sala",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-12.jpg",
       "descricao": ""
     },
     {
@@ -1530,46 +1504,7 @@
       "totalCotas": null,
       "buscaGoogle": "Luminária de Piso (Abajur de Chão)",
       "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
-    },
-    {
-      "id": "sal-14",
-      "nome": "Quadros Decorativos",
-      "categoria": "sala",
-      "tipo": "fisico",
-      "preco": 129,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Quadros Decorativos",
-      "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
-    },
-    {
-      "id": "sal-15",
-      "nome": "Espelho Decorativo de Parede",
-      "categoria": "sala",
-      "tipo": "fisico",
-      "preco": 249,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Espelho Decorativo de Parede",
-      "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
-    },
-    {
-      "id": "sal-16",
-      "nome": "Vasos e Cachepôs Decorativos",
-      "categoria": "sala",
-      "tipo": "fisico",
-      "preco": 79,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Vasos e Cachepôs Decorativos",
-      "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-13.jpg",
       "descricao": ""
     },
     {
@@ -1582,7 +1517,7 @@
       "totalCotas": null,
       "buscaGoogle": "Relógio de Parede",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-17.jpg",
       "descricao": ""
     },
     {
@@ -1595,7 +1530,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Difusor de Aromas e Velas Aromáticas",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-18.jpg",
       "descricao": ""
     },
     {
@@ -1608,7 +1543,7 @@
       "totalCotas": null,
       "buscaGoogle": "Porta-Retratos",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/sal-19.jpg",
       "descricao": ""
     },
     {
@@ -1621,7 +1556,7 @@
       "totalCotas": null,
       "buscaGoogle": "Ferro a Vapor Ultragliss",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-01.jpg",
       "descricao": ""
     },
     {
@@ -1634,7 +1569,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de Toalhas Buddemeyer Doris",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-02.jpg",
       "descricao": ""
     },
     {
@@ -1647,7 +1582,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de Toalhas Buddemeyer Maya Extra Soft",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-03.jpg",
       "descricao": ""
     },
     {
@@ -1660,7 +1595,7 @@
       "totalCotas": null,
       "buscaGoogle": "Tábua de Passar Roupa",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-04.jpg",
       "descricao": ""
     },
     {
@@ -1673,7 +1608,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de Tapetes para Banheiro",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-05.jpg",
       "descricao": ""
     },
     {
@@ -1686,7 +1621,7 @@
       "totalCotas": null,
       "buscaGoogle": "Cesto de Roupas em Bambu",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-06.jpg",
       "descricao": ""
     },
     {
@@ -1699,7 +1634,7 @@
       "totalCotas": null,
       "buscaGoogle": "Roupões de Banho Casal (2 unidades)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-07.jpg",
       "descricao": ""
     },
     {
@@ -1712,7 +1647,7 @@
       "totalCotas": null,
       "buscaGoogle": "Toalhas de Rosto e Lavabo Extras",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-08.jpg",
       "descricao": ""
     },
     {
@@ -1725,7 +1660,7 @@
       "totalCotas": null,
       "buscaGoogle": "Pisos Antiderrapantes Avulsos para Banheiro",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-09.jpg",
       "descricao": ""
     },
     {
@@ -1738,7 +1673,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Acessórios para Banheiro (Porta-Sabonete e Porta-Escovas)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-10.jpg",
       "descricao": ""
     },
     {
@@ -1751,7 +1686,7 @@
       "totalCotas": null,
       "buscaGoogle": "Lixeira com Pedal para Banheiro",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-11.jpg",
       "descricao": ""
     },
     {
@@ -1764,7 +1699,7 @@
       "totalCotas": null,
       "buscaGoogle": "Passadeira a Vapor Portátil (Steamer)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-12.jpg",
       "descricao": ""
     },
     {
@@ -1777,7 +1712,7 @@
       "totalCotas": null,
       "buscaGoogle": "Varal de Chão Dobrável com Abas",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-13.jpg",
       "descricao": ""
     },
     {
@@ -1790,7 +1725,7 @@
       "totalCotas": null,
       "buscaGoogle": "Mop Giratório com Balde e Refil Extra",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-14.jpg",
       "descricao": ""
     },
     {
@@ -1803,7 +1738,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Limpeza (Vassoura, Rodo, Pá de Lixo e Balde)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-15.jpg",
       "descricao": ""
     },
     {
@@ -1816,7 +1751,7 @@
       "totalCotas": null,
       "buscaGoogle": "Organizadores ou Prateleira Multiuso para Lavanderia",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-16.jpg",
       "descricao": ""
     },
     {
@@ -1829,7 +1764,7 @@
       "totalCotas": null,
       "buscaGoogle": "Cesto de Pregadores e Sacos para Roupas Delicadas",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-17.jpg",
       "descricao": ""
     },
     {
@@ -1842,7 +1777,7 @@
       "totalCotas": null,
       "buscaGoogle": "Escada Dobrável Doméstica (3 a 5 degraus)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-18.jpg",
       "descricao": ""
     },
     {
@@ -1855,7 +1790,7 @@
       "totalCotas": null,
       "buscaGoogle": "Secador de Cabelo",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/ban-19.jpg",
       "descricao": ""
     },
     {
@@ -1868,7 +1803,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Ferramentas Básico (Martelo, Chaves, Alicate e Trena)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/bar-01.jpg",
       "descricao": ""
     },
     {
@@ -1881,7 +1816,7 @@
       "totalCotas": null,
       "buscaGoogle": "Parafusadeira / Furadeira sem Fio",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/bar-02.jpg",
       "descricao": ""
     },
     {
@@ -1894,59 +1829,7 @@
       "totalCotas": null,
       "buscaGoogle": "Kit Churrasco (Faca, Garfo Trinchante, Pegador e Tábua)",
       "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
-    },
-    {
-      "id": "bar-04",
-      "nome": "Churrasqueira Elétrica ou Portátil",
-      "categoria": "bar-utilidades",
-      "tipo": "fisico",
-      "preco": 169,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Churrasqueira Elétrica ou Portátil",
-      "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
-    },
-    {
-      "id": "bar-05",
-      "nome": "Kit Bar / Caipirinha e Balde de Gelo",
-      "categoria": "bar-utilidades",
-      "tipo": "fisico",
-      "preco": 89,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Kit Bar / Caipirinha e Balde de Gelo",
-      "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
-    },
-    {
-      "id": "bar-06",
-      "nome": "Saca-Rolhas Elétrico ou Sommelier",
-      "categoria": "bar-utilidades",
-      "tipo": "fisico",
-      "preco": 129,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Saca-Rolhas Elétrico ou Sommelier",
-      "linkProduto": "",
-      "imagem": "",
-      "descricao": ""
-    },
-    {
-      "id": "bar-07",
-      "nome": "Caixa Térmica (Cooler) ou Bolsa Térmica",
-      "categoria": "bar-utilidades",
-      "tipo": "fisico",
-      "preco": 289,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Caixa Térmica (Cooler) ou Bolsa Térmica",
-      "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/bar-03.jpg",
       "descricao": ""
     },
     {
@@ -1959,7 +1842,7 @@
       "totalCotas": null,
       "buscaGoogle": "Jogo de Malas de Viagem (P, M e G)",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/bar-08.jpg",
       "descricao": ""
     },
     {
@@ -1972,7 +1855,7 @@
       "totalCotas": null,
       "buscaGoogle": "Extensão Elétrica e Filtro de Linha",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/bar-09.jpg",
       "descricao": ""
     },
     {
@@ -1985,34 +1868,8 @@
       "totalCotas": null,
       "buscaGoogle": "Caixa Organizadora para Primeiros Socorros",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/bar-10.jpg",
       "descricao": ""
-    },
-    {
-      "id": "lua-01",
-      "nome": "Passagens da lua de mel",
-      "categoria": "lua-de-mel",
-      "tipo": "cota",
-      "preco": null,
-      "valorCota": 150,
-      "totalCotas": 20,
-      "buscaGoogle": "",
-      "linkProduto": "",
-      "imagem": "",
-      "descricao": "Cada cota ajuda a gente a chegar lá."
-    },
-    {
-      "id": "lua-02",
-      "nome": "Hospedagem da lua de mel",
-      "categoria": "lua-de-mel",
-      "tipo": "cota",
-      "preco": null,
-      "valorCota": 100,
-      "totalCotas": 30,
-      "buscaGoogle": "",
-      "linkProduto": "",
-      "imagem": "",
-      "descricao": "Uma noite de descanso a dois por cota."
     },
     {
       "id": "div-01",
@@ -2024,7 +1881,7 @@
       "totalCotas": null,
       "buscaGoogle": "",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/div-01.jpg",
       "descricao": "Cobre uma semana de louça acumulada."
     },
     {
@@ -2037,7 +1894,7 @@
       "totalCotas": null,
       "buscaGoogle": "",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/div-02.jpg",
       "descricao": "Servido por um dos dois. Ainda vamos decidir quem."
     },
     {
@@ -2050,7 +1907,7 @@
       "totalCotas": null,
       "buscaGoogle": "",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/div-03.jpg",
       "descricao": "A gente promete agradecer toda vez que ele chegar."
     },
     {
@@ -2063,7 +1920,7 @@
       "totalCotas": null,
       "buscaGoogle": "",
       "linkProduto": "",
-      "imagem": "",
+      "imagem": "./assets/produtos/div-04.jpg",
       "descricao": "Para usar na primeira discussão sobre onde guardar o quê."
     }
   ]

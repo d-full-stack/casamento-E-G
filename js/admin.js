@@ -60,7 +60,6 @@ const els = {
 
   statConfirmado: document.getElementById("stat-confirmado"),
   statInformado: document.getElementById("stat-informado"),
-  statCotas: document.getElementById("stat-cotas"),
   statReservas: document.getElementById("stat-reservas"),
 
   listaPagamentos: document.getElementById("lista-pagamentos"),
@@ -145,33 +144,15 @@ function linkWhatsapp(digitos, nomeConvidado, itemNome) {
   return `https://wa.me/${comDdi}?text=${msg}`;
 }
 
-async function carregarCatalogoCotas() {
-  try {
-    const resp = await fetch("./data/presentes.json?v=20261206", { cache: "no-store" });
-    if (!resp.ok) return;
-    const data = await resp.json();
-    const ids = (data.itens || [])
-      .filter((item) => item.tipo === "cota" && Number(item.valorCota) > 0 && Number(item.totalCotas) > 0)
-      .map((item) => item.id);
-    adminState.cotaItemIds = new Set(ids);
-  } catch {
-    adminState.cotaItemIds = new Set();
-  }
-}
-
 function renderizarResumo() {
   const confirmados = adminState.pagamentos.filter((p) => p.status === "confirmado");
   const informados = adminState.pagamentos.filter((p) => p.status !== "confirmado");
 
   const totalConfirmado = confirmados.reduce((acc, p) => acc + Number(p.valor || 0), 0);
   const totalInformado = informados.reduce((acc, p) => acc + Number(p.valor || 0), 0);
-  const totalCotas = confirmados
-    .filter((p) => adminState.cotaItemIds.has(p.itemId))
-    .reduce((acc, p) => acc + Number(p.cotas || 1), 0);
 
   els.statConfirmado.textContent = brl.format(totalConfirmado);
   els.statInformado.textContent = brl.format(totalInformado);
-  els.statCotas.textContent = String(totalCotas);
   els.statReservas.textContent = String(adminState.reservas.length);
 }
 
@@ -212,7 +193,7 @@ function renderizarPagamentos() {
         await alternarStatusPagamento(
           pag,
           confirmado ? "informado" : "confirmado",
-          adminState.cotaItemIds.has(pag.itemId)
+          false
         );
       } finally {
         btn.disabled = false;
@@ -676,8 +657,6 @@ async function iniciar() {
     els.emailInput.value = "noivos@modo-demo.local";
     els.btnLoginSubmit.textContent = "Entrar no modo demonstração";
   }
-
-  await carregarCatalogoCotas();
 
   await observeAdminAuth(async (user, motivo) => {
     adminState.user = user;

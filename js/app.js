@@ -119,11 +119,6 @@ const els = {
   step1: document.getElementById("presente-step-1"),
   step2: document.getElementById("presente-step-2"),
   step3: document.getElementById("presente-step-3"),
-  grupoCotas: document.getElementById("grupo-cotas"),
-  btnCotaMenos: document.getElementById("btn-cota-menos"),
-  btnCotaMais: document.getElementById("btn-cota-mais"),
-  cotaQtdDisplay: document.getElementById("cota-qtd-display"),
-  cotaResumoValor: document.getElementById("cota-resumo-valor"),
   grupoValorLivre: document.getElementById("grupo-valor-livre"),
   presenteValorInput: document.getElementById("presente-valor-input"),
   grupoValorFixo: document.getElementById("grupo-valor-fixo"),
@@ -160,17 +155,10 @@ function formatarMoeda(valor) {
 }
 
 function getFormatoEfetivo(item) {
-  if (item.tipo === "cota") {
-    const temCotaValida =
-      Number(item.valorCota) > 0 && Number(item.totalCotas) > 0;
-    return temCotaValida ? "cota" : "fisico";
-  }
-  return item.tipo || "fisico";
+  return item.tipo === "simbolico" ? "simbolico" : "fisico";
 }
 
 function getValorReferencia(item) {
-  const formato = getFormatoEfetivo(item);
-  if (formato === "cota") return Number(item.valorCota);
   return item.preco !== null && item.preco !== undefined ? Number(item.preco) : null;
 }
 
@@ -277,14 +265,12 @@ const CATEGORIA_ICONES = {
   sala: `<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M4 12h20v6H4v-6Z"/><path d="M6 18v3"/><path d="M22 18v3"/></svg>`,
   "banho-lavanderia": `<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4s6 6.8 6 11.2a6 6 0 1 1-12 0C8 10.8 14 4 14 4Z"/><path d="M11.5 16.5a2.8 2.8 0 0 0 2.5 2.5"/></svg>`,
   "bar-utilidades": `<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h12l-1.5 7.5a4.5 4.5 0 0 1-9 0L8 5Z"/><path d="M14 17v6"/><path d="M10 23h8"/></svg>`,
-  "lua-de-mel": `<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 5 12 16"/><path d="M23 5 16 23l-4-7-7-4 18-7Z"/></svg>`,
   divertidos: `<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4 16.5 10.5 23 13l-6.5 2.5L14 22l-2.5-6.5L5 13l6.5-2.5L14 4Z"/></svg>`
 };
 
 function renderizarChips() {
   const chips = [
     { id: "todas", nome: "Todos" },
-    { id: "faca-parte", nome: "Faça parte" },
     ...state.categorias
   ];
 
@@ -327,7 +313,6 @@ function intercalarPorCategoria(itens) {
     "sala",
     "banho-lavanderia",
     "bar-utilidades",
-    "lua-de-mel",
     "divertidos"
   ];
   const filas = new Map();
@@ -353,8 +338,6 @@ function intercalarPorCategoria(itens) {
 }
 
 function ordenarPorConversao(itens) {
-  const cotasFinais = [];
-  const cotasCompletas = [];
   const simbolicos = [];
   const fisicosComLink = [];
   const fisicosComPreco = [];
@@ -365,26 +348,13 @@ function ordenarPorConversao(itens) {
   itens.forEach((item) => {
     const formato = getFormatoEfetivo(item);
 
-    if (formato === "cota") {
-      const preenchidas = Number(state.progresso[item.id]?.cotasPreenchidas || 0);
-      const total = Number(item.totalCotas || 0);
-      if (total > 0 && preenchidas >= total) {
-        cotasCompletas.push(item);
-      } else if (item.categoria === "lua-de-mel") {
-        cotasFinais.push(item);
-      } else {
-        fisicosComPreco.push(item);
-      }
-      return;
-    }
-
     if (formato === "simbolico") {
       simbolicos.push(item);
       return;
     }
 
-    const reservado = Boolean(state.reservasPublicas[item.id]?.reservado);
-    const meu = state.minhasReservas.has(item.id);
+    const reservado = Boolean(state.reservasPublicas[item.id]?.reservado) || Boolean(item.reservadoFixo);
+    const meu = state.minhasReservas.has(item.id) && !item.reservadoFixo;
     if (meu) {
       reservadosPorMim.push(item);
       return;
@@ -405,14 +375,6 @@ function ordenarPorConversao(itens) {
     }
   });
 
-  cotasFinais.sort((a, b) => {
-    const pa = Number(state.progresso[a.id]?.cotasPreenchidas || 0) / Number(a.totalCotas || 1);
-    const pb = Number(state.progresso[b.id]?.cotasPreenchidas || 0) / Number(b.totalCotas || 1);
-    if ((pa > 0) !== (pb > 0)) return pb > 0 ? 1 : -1;
-    if (pa !== pb) return pb - pa;
-    return Number(a.valorCota || 0) - Number(b.valorCota || 0);
-  });
-
   simbolicos.sort((a, b) => Number(a.preco || 0) - Number(b.preco || 0));
 
   fisicosComLink.sort((a, b) => {
@@ -421,22 +383,13 @@ function ordenarPorConversao(itens) {
     return pa - pb;
   });
 
-  fisicosComPreco.sort((a, b) => {
-    const va = Number(getValorReferencia(a) || 0);
-    const vb = Number(getValorReferencia(b) || 0);
-    if (va !== vb) return va - vb;
-    const fa = getFormatoEfetivo(a) === "cota" ? 1 : 0;
-    const fb = getFormatoEfetivo(b) === "cota" ? 1 : 0;
-    return fb - fa;
-  });
+  fisicosComPreco.sort((a, b) => Number(getValorReferencia(a) || 0) - Number(getValorReferencia(b) || 0));
 
   return [
     ...fisicosComLink,
     ...fisicosComPreco,
     ...intercalarPorCategoria(fisicosRestantes),
-    ...cotasFinais,
     ...simbolicos,
-    ...cotasCompletas,
     ...reservadosPorMim,
     ...reservadosPorOutros
   ];
@@ -446,9 +399,7 @@ function filtrarItens() {
   const termo = normalizarTexto(state.busca);
 
   const filtrados = state.itens.filter((item) => {
-    if (state.categoriaAtiva === "faca-parte") {
-      if (getFormatoEfetivo(item) !== "cota") return false;
-    } else if (state.categoriaAtiva !== "todas" && item.categoria !== state.categoriaAtiva) {
+    if (state.categoriaAtiva !== "todas" && item.categoria !== state.categoriaAtiva) {
       return false;
     }
 
@@ -506,8 +457,8 @@ function criarLinksSecundarios(item) {
 
 function criarCardItem(item) {
   const formato = getFormatoEfetivo(item);
-  const reservado = Boolean(state.reservasPublicas[item.id]?.reservado);
-  const reservadoPorMim = state.minhasReservas.has(item.id);
+  const reservado = Boolean(state.reservasPublicas[item.id]?.reservado) || Boolean(item.reservadoFixo);
+  const reservadoPorMim = state.minhasReservas.has(item.id) && !item.reservadoFixo;
   const reservadoPorOutro = formato === "fisico" && reservado && !reservadoPorMim;
   const categoriaNome = getNomeCategoria(item.categoria);
   const temImagem = typeof item.imagem === "string" && item.imagem.trim() !== "";
@@ -549,26 +500,7 @@ function criarCardItem(item) {
       : "";
 
   let corpoEspecifico = "";
-  if (formato === "cota") {
-    const preenchidas = Math.min(
-      Number(item.totalCotas),
-      Number(state.progresso[item.id]?.cotasPreenchidas || 0)
-    );
-    const pct = Math.min(100, Math.round((preenchidas / Number(item.totalCotas)) * 100));
-    corpoEspecifico = `
-      ${item.descricao ? `<p class="gift-desc">${escapeHtml(item.descricao)}</p>` : ""}
-      <p class="gift-price">${formatarMoeda(item.valorCota)} por cota</p>
-      <div class="cota-progress">
-        <div class="cota-track" role="progressbar" aria-valuenow="${preenchidas}" aria-valuemin="0" aria-valuemax="${item.totalCotas}" aria-label="Cotas preenchidas">
-          <div class="cota-fill" style="width: ${pct}%"></div>
-        </div>
-        <div class="cota-stats">
-          <span>${preenchidas} de ${item.totalCotas} cotas</span>
-          <span>${pct}%</span>
-        </div>
-      </div>
-    `;
-  } else if (formato === "simbolico") {
+  if (formato === "simbolico") {
     const precoValido = item.preco !== null && item.preco !== undefined && Number(item.preco) > 0;
     corpoEspecifico = `
       ${item.descricao ? `<p class="gift-desc">${escapeHtml(item.descricao)}</p>` : ""}
@@ -591,14 +523,7 @@ function criarCardItem(item) {
 
   const actionsEl = card.querySelector(".gift-actions");
 
-  if (formato === "cota") {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "btn btn-primary";
-    btn.textContent = "Dar uma cota";
-    btn.addEventListener("click", () => abrirModalPresente({ tipo: "cota", item }));
-    actionsEl.appendChild(btn);
-  } else if (formato === "simbolico") {
+  if (formato === "simbolico") {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "btn btn-primary";
@@ -967,15 +892,6 @@ function definirPassoPresente(passo) {
   });
 }
 
-function atualizarCalculoCota() {
-  const { item, cotas } = state.modalPresente;
-  if (!item) return;
-  const total = cotas * Number(item.valorCota);
-  state.modalPresente.valor = total;
-  els.cotaQtdDisplay.textContent = String(cotas);
-  els.cotaResumoValor.textContent = `${cotas} ${cotas === 1 ? "cota" : "cotas"} · Total: ${formatarMoeda(total)}`;
-}
-
 function abrirModalPresente({ tipo, item = null, valorInicial = 100, valorFixo = false }) {
   const isValorFixo =
     tipo === "simbolico" || tipo === "fisico-pix" || (tipo === "pix-livre" && Boolean(valorFixo));
@@ -984,11 +900,9 @@ function abrirModalPresente({ tipo, item = null, valorInicial = 100, valorFixo =
     item,
     cotas: 1,
     valor:
-      tipo === "cota"
-        ? Number(item.valorCota)
-        : tipo === "simbolico" || tipo === "fisico-pix"
-          ? Number(item.preco)
-          : Number(valorInicial),
+      tipo === "simbolico" || tipo === "fisico-pix"
+        ? Number(item.preco)
+        : Number(valorInicial),
     valorFixo: isValorFixo,
     nome: els.presenteNomeInput.value || "",
     metodo: "pix",
@@ -1002,23 +916,14 @@ function abrirModalPresente({ tipo, item = null, valorInicial = 100, valorFixo =
   els.recadoTexto.value = "";
   els.recadoContador.textContent = "0 / 300 caracteres";
 
-  if (tipo === "cota") {
-    els.modalPresenteTitulo.textContent = "Dar uma cota";
-    els.presenteSubtitulo.textContent = item.nome;
-    els.grupoCotas.hidden = false;
-    els.grupoValorLivre.hidden = true;
-    els.grupoValorFixo.hidden = true;
-    atualizarCalculoCota();
-  } else if (tipo === "simbolico" || tipo === "fisico-pix") {
+  if (tipo === "simbolico" || tipo === "fisico-pix") {
     els.modalPresenteTitulo.textContent = tipo === "fisico-pix" ? "Presentear via Pix" : "Presentear";
     els.presenteSubtitulo.textContent = item.nome;
-    els.grupoCotas.hidden = true;
     els.grupoValorLivre.hidden = true;
     els.grupoValorFixo.hidden = false;
     els.presenteValorFixoTexto.textContent = formatarMoeda(item.preco);
   } else {
     els.modalPresenteTitulo.textContent = "Pix livre";
-    els.grupoCotas.hidden = true;
     if (isValorFixo) {
       els.presenteSubtitulo.textContent = "Valor selecionado";
       els.grupoValorLivre.hidden = true;
@@ -1035,20 +940,6 @@ function abrirModalPresente({ tipo, item = null, valorInicial = 100, valorFixo =
   definirPassoPresente(1);
   abrirModalEl(els.modalPresente, tipo === "pix-livre" && !isValorFixo && !valorInicial ? els.presenteValorInput : els.presenteNomeInput);
 }
-
-els.btnCotaMenos.addEventListener("click", () => {
-  if (state.modalPresente.cotas > 1) {
-    state.modalPresente.cotas -= 1;
-    atualizarCalculoCota();
-  }
-});
-
-els.btnCotaMais.addEventListener("click", () => {
-  if (state.modalPresente.cotas < 50) {
-    state.modalPresente.cotas += 1;
-    atualizarCalculoCota();
-  }
-});
 
 els.step1.addEventListener("submit", (e) => {
   e.preventDefault();
@@ -1433,7 +1324,7 @@ async function iniciar() {
   configurarScrollInfinito();
 
   try {
-    const resp = await fetch("./data/presentes.json?v=20261206", { cache: "no-store" });
+    const resp = await fetch("./data/presentes.json?v=20261217a", { cache: "no-store" });
     if (!resp.ok) throw new Error("Falha ao carregar presentes.json");
     const data = await resp.json();
     state.categorias = data.categorias || [];

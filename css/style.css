@@ -912,14 +912,15 @@ textarea {
   aspect-ratio: 4 / 3;
   border-radius: 10px;
   overflow: hidden;
-  background-color: var(--bg-tinted);
+  background-color: #ffffff;
+  border: 1px solid var(--border-hairline);
   margin-bottom: 0.25rem;
 }
 
 .gift-card-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .gift-meta-row {
@@ -1715,7 +1716,7 @@ textarea {
 
 .summary-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
   margin-bottom: 2rem;
 }
