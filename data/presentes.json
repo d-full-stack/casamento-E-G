@@ -1300,19 +1300,6 @@
       "descricao": ""
     },
     {
-      "id": "qua-18",
-      "nome": "Espelho de Corpo Inteiro",
-      "categoria": "quarto",
-      "tipo": "fisico",
-      "preco": 449,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Espelho de Corpo Inteiro",
-      "linkProduto": "",
-      "imagem": "./assets/produtos/qua-18.jpg",
-      "descricao": ""
-    },
-    {
       "id": "qua-19",
       "nome": "Kit Cabides de Veludo (50 unidades)",
       "categoria": "quarto",
@@ -1496,13 +1483,13 @@
     },
     {
       "id": "sal-17",
-      "nome": "Relógio de Parede",
+      "nome": "Relógio de Parede Preto ou branco",
       "categoria": "sala",
       "tipo": "fisico",
       "preco": 89,
       "valorCota": null,
       "totalCotas": null,
-      "buscaGoogle": "Relógio de Parede",
+      "buscaGoogle": "Relógio de Parede Preto ou branco",
       "linkProduto": "",
       "imagem": "./assets/produtos/sal-17.jpg",
       "descricao": ""
@@ -1635,19 +1622,6 @@
       "buscaGoogle": "Toalhas de Rosto e Lavabo Extras",
       "linkProduto": "",
       "imagem": "./assets/produtos/ban-08.jpg",
-      "descricao": ""
-    },
-    {
-      "id": "ban-09",
-      "nome": "Pisos Antiderrapantes Avulsos para Banheiro",
-      "categoria": "banho-lavanderia",
-      "tipo": "fisico",
-      "preco": 49,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Pisos Antiderrapantes Avulsos para Banheiro",
-      "linkProduto": "",
-      "imagem": "./assets/produtos/ban-09.jpg",
       "descricao": ""
     },
     {
@@ -1804,19 +1778,6 @@
       "buscaGoogle": "Kit Churrasco (Faca, Garfo Trinchante, Pegador e Tábua)",
       "linkProduto": "",
       "imagem": "./assets/produtos/bar-03.jpg",
-      "descricao": ""
-    },
-    {
-      "id": "bar-08",
-      "nome": "Jogo de Malas de Viagem (P, M e G)",
-      "categoria": "bar-utilidades",
-      "tipo": "fisico",
-      "preco": 599,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Jogo de Malas de Viagem (P, M e G)",
-      "linkProduto": "",
-      "imagem": "./assets/produtos/bar-08.jpg",
       "descricao": ""
     },
     {
