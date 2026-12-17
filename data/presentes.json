@@ -1118,19 +1118,6 @@
       "reservadoFixo": true
     },
     {
-      "id": "qua-03",
-      "nome": "Penteadeira com Espelho",
-      "categoria": "quarto",
-      "tipo": "fisico",
-      "preco": 649,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Penteadeira com Espelho",
-      "linkProduto": "",
-      "imagem": "./assets/produtos/qua-03.jpg",
-      "descricao": ""
-    },
-    {
       "id": "qua-04",
       "nome": "Edredom 100% Algodão",
       "categoria": "quarto",
@@ -1778,19 +1765,6 @@
       "buscaGoogle": "Escada Dobrável Doméstica (3 a 5 degraus)",
       "linkProduto": "",
       "imagem": "./assets/produtos/ban-18.jpg",
-      "descricao": ""
-    },
-    {
-      "id": "ban-19",
-      "nome": "Secador de Cabelo",
-      "categoria": "banho-lavanderia",
-      "tipo": "fisico",
-      "preco": 179,
-      "valorCota": null,
-      "totalCotas": null,
-      "buscaGoogle": "Secador de Cabelo",
-      "linkProduto": "",
-      "imagem": "./assets/produtos/ban-19.jpg",
       "descricao": ""
     },
     {

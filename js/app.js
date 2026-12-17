@@ -470,9 +470,11 @@ function criarCardItem(item) {
 
   let topoMidiaOuIcone = "";
   if (temImagem) {
+    const imgBase = item.imagem.trim();
+    const imgSrc = imgBase.startsWith("./") && !imgBase.includes("?") ? `${imgBase}?v=20261217b` : imgBase;
     topoMidiaOuIcone = `
       <div class="gift-card-media">
-        <img src="${escapeHtml(item.imagem.trim())}" alt="${escapeHtml(item.nome)}" loading="lazy" />
+        <img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(item.nome)}" loading="lazy" />
       </div>
     `;
   }
@@ -1324,7 +1326,7 @@ async function iniciar() {
   configurarScrollInfinito();
 
   try {
-    const resp = await fetch("./data/presentes.json?v=20261217a", { cache: "no-store" });
+    const resp = await fetch("./data/presentes.json?v=20261217b", { cache: "no-store" });
     if (!resp.ok) throw new Error("Falha ao carregar presentes.json");
     const data = await resp.json();
     state.categorias = data.categorias || [];
